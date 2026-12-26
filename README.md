@@ -5,15 +5,22 @@
 
 # SpreeDrive 4.1 · Berlin Stories
 
-**An offline 3D driving game by [Konlavach Mengsuwan](https://github.com/KonlavachMengsuwan)**
+**A 3D driving game by [Konlavach Mengsuwan](https://github.com/KonlavachMengsuwan)**
+
+<h2 align="center"><a href="https://konlavachmengsuwan.github.io/spreedrive-fictional/">▶ Play SpreeDrive in your browser</a></h2>
+<p align="center">
+  <a href="https://konlavachmengsuwan.github.io/spreedrive-fictional/"><img src="images/play-qr.png" width="180" height="180" alt="Scan or tap to play SpreeDrive 4.1 on GitHub Pages"></a><br>
+  <strong>Scan with your phone or tap the code.</strong><br>
+  Play on a phone or laptop without installing an app or signing in.
+</p>
 
 It’s 08:30 at Alexanderplatz. Mika has a timed ticket for the museum. A yellow tram rolls past your window, a pedestrian steps off the kerb and a cyclist pulls out from behind a bus. Can you get Mika to Museumsinsel without a hard stop?
 
-**[Download the game · ZIP, 2.1 MB](downloads/SpreeDrive-4.1.zip?raw=true)** &nbsp; · &nbsp; [Player guide](GUIDE.md) &nbsp; · &nbsp; [Meet the fleet](INTERIORS.md) &nbsp; · &nbsp; [Build and test](GUIDE.md#build-and-test)
+[Player guide](GUIDE.md) &nbsp; · &nbsp; [Meet the fleet](INTERIORS.md) &nbsp; · &nbsp; [Offline ZIP · 2.1 MB](downloads/SpreeDrive-4.1.zip?raw=true) &nbsp; · &nbsp; [Build and test](GUIDE.md#build-and-test)
 
 ## Your first fare
 
-1. **Extract the ZIP** and open `SpreeDrive-4.1.html` in Chrome or another browser with WebGL enabled. If GitHub opens a file preview, select **Download raw file**. If you already have the source folder, open `index.html` locally.
+1. **[Open the showroom](https://konlavachmengsuwan.github.io/spreedrive-fictional/)** in a browser with WebGL enabled. On a phone, turn sideways for a wider view and use the touch controls. On a laptop, use **WASD** to drive and the **arrow keys** to look around.
 2. **Choose Taxi shift → Morning at the museum.** Keep steering assist on, accept the ride and select **Pick up**. Press **C** for the driver’s seat and turn on the speaker to hear the tram bells.
 3. **Follow the route to the gold zone.** Stop inside it and hold **S** or **Brake** for one second. Select **View fare** to see how your passenger rated the ride.
 
@@ -91,7 +98,7 @@ The eight fictional makes each have four models. Every model comes in Kiez, Spre
 
 [All controls](GUIDE.md#controls) · [Parking demonstration](images/studio1-wide.jpg) · [Phone layout](images/studio1-phone.jpg)
 
-The game runs offline after extraction. Progress stays in your browser when local storage is available. Moving or renaming the file may start a separate save. On a phone, turn sideways for a wider view. Local HTML support varies by device.
+**Playing offline?** Extract the [offline ZIP](downloads/SpreeDrive-4.1.zip?raw=true) and open `SpreeDrive-4.1.html`. If you already have the source folder, open `index.html`. Progress stays in your browser when local storage is available. The website and the offline file have separate saves.
 
 ## Inside the project
 

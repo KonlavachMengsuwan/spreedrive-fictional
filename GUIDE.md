@@ -1,6 +1,6 @@
 # SpreeDrive 4.1 · Berlin Stories
 
-**[Download offline game](downloads/SpreeDrive-4.1.zip?raw=true)** · [Overview](README.md) · [Cabin design notes](INTERIORS.md)
+**[Play in your browser](https://konlavachmengsuwan.github.io/spreedrive-fictional/)** · [Offline ZIP](downloads/SpreeDrive-4.1.zip?raw=true) · [Overview](README.md) · [Cabin design notes](INTERIORS.md)
 
 **A game by [Konlavach Mengsuwan](https://github.com/KonlavachMengsuwan)**
 
@@ -212,7 +212,9 @@ Open **Test drive → Berlin streets → Last journey** for the version you drov
 
 ## Local saves and offline play
 
-Extract **[SpreeDrive-4.1.zip](downloads/SpreeDrive-4.1.zip)** and open **SpreeDrive-4.1.html** in a browser with WebGL enabled. The single HTML file includes the fleet, map, audio and game engine. A connection is only needed if you choose to follow external references. On Android, extract the ZIP first and open the HTML in a WebGL-capable browser. Local file handling depends on the device and browser.
+For instant play, [open SpreeDrive](https://konlavachmengsuwan.github.io/spreedrive-fictional/) on your phone or laptop. You can also scan the [QR code](images/play-qr.png) with your phone camera. The website and the offline file keep separate saves.
+
+For offline play, extract **[SpreeDrive-4.1.zip](downloads/SpreeDrive-4.1.zip?raw=true)** and open **SpreeDrive-4.1.html** in a browser with WebGL enabled. The single HTML file includes the fleet, map, audio and game engine. A connection is only needed if you choose to follow external references. Local file handling depends on the device and browser.
 
 The game stores taxi results, favourites, notes, comparison choices, paint, career checkpoints and rewards, the last scored trip per car, parking bests and seat settings in the browser when available. It uses its own keys beginning with `spree.fiction.41`. Moving or renaming the file may create a separate save. Export important notes before clearing browser storage. The game has no account system or save server.
 
