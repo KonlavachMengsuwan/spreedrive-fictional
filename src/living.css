@@ -1,0 +1,116 @@
+.living [data-fb=conditions]{color:#e0eebf;background:#ffffff0b;font-variant-numeric:tabular-nums;margin-left:4px}
+.living [data-fb=conditions] svg{width:16px}
+.living .bf-keys{white-space:pre}
+.living .bf-dialog{width:min(650px,100%);background:linear-gradient(150deg,#1d303b,#111e28);border:1px solid #485960;box-shadow:0 24px 80px #020d1780}
+.living .bf-popup{place-items:safe center;z-index:9}
+.living .bf-popup.editing{background:#07101929;backdrop-filter:none;justify-items:end}
+.living .bf-popup.editing .bf-dialog{max-width:435px}
+.living #bf-odometer{color:var(--g);font-weight:800}
+.living .bf-dialog .note{font-weight:500;line-height:1.55;font-size:12px;color:#bfced9}
+.living .lv-tabs{display:flex;gap:4px;margin:17px 0 15px;padding:4px;background:#0c1921;border-radius:12px}
+.living .lv-tabs button{min-height:33px;flex:1;padding:5px;font-size:13px;color:#b1c2ce}
+.living .lv-tabs [aria-pressed=true]{color:var(--g);background:#2a3e48;box-shadow:0 2px 6px #0001}
+.lv-sun,.lv-options,.lv-hours,.lv-weather{display:flex;align-items:center;justify-content:space-between;gap:7px}
+.lv-sun output{display:block;font-size:30px;font-weight:800;letter-spacing:-.04em}
+.lv-sun small,.jr-hero span{font-size:10px;font-weight:800;letter-spacing:.13em;color:#d3f579}
+.lv-cycle{width:60%;margin:0 8px;height:40px;position:relative;background:linear-gradient(90deg,#172746,#36376a 17%,#e29176 25%,#72add5 34%,#54a5d6 56%,#fdb67c 72%,#914c72 81%,#142747);border-radius:8px;box-shadow:inset 0 0 0 1px #ffffff18}
+.lv-cycle span{position:absolute;background:#fffbd5;width:13px;height:13px;top:50%;border-radius:50%;box-shadow:0 0 12px #fff3ad;transform:translate(-50%,-50%)}
+.living .lv-slider{width:100%;margin:13px 0 0;padding:0;cursor:pointer;accent-color:var(--g);touch-action:none}
+.living .lv-hours button{font-size:11px;color:#c4cfd5;min-height:29px;min-width:0;padding:3px}
+.lv-weather{margin:12px 0 17px}
+.living .lv-weather button{flex:1;flex-direction:column;text-align:center;min-height:78px;border:1px solid #ffffff24;background:#ffffff06;padding:5px;font-size:12px;line-height:1.1}
+.living .lv-weather button svg{width:24px;height:24px}
+.living .lv-weather [aria-pressed=true]{background:#d3f5791c;border-color:var(--g);color:var(--g)}
+.lv-options{flex-wrap:wrap;font-size:12px;gap:12px}
+.lv-options label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.lv-options select{padding:7px;min-height:32px}
+.lv-options input{width:18px;height:18px;margin:0;accent-color:var(--g)}
+.living .drv-panel [data-look]{color:#bae6fb;background:#a5d9ff12}
+.living .drv-panel [data-look].occupied,.living .drv-panel [data-look][aria-pressed=true]{background:#ffbf54;color:#182028}
+.living.lv-left .sd-left,.living.lv-right .sd-right{border-color:#ffbf54;box-shadow:0 0 12px #ffa5429c}
+.living.lv-peeking .sd-mirrors{visibility:hidden}
+.living.lv-peeking .bf-map,.living.lv-peeking .bf-navigate{visibility:hidden}
+.living .bf-popup.editing .bf-buttons button{padding:7px 9px;font-size:12px}
+.living .lv-check{position:absolute;top:19%;left:50%;transform:translateX(-50%);border-radius:12px;padding:8px 13px;color:#f8feff;background:#152733ee;border:1px solid #ffffff47;font-size:13px;pointer-events:none;white-space:nowrap;box-shadow:0 4px 20px #0002}
+.living .lv-check.risk{background:#ffc365;color:#2a241b;border-color:#ffe07a}
+.jr-hero{position:relative;overflow:hidden;border-radius:13px;background:#14252e;border:1px solid #ffffff1a;display:flex;justify-content:space-between;align-items:center;gap:15px;min-height:118px;padding:17px}
+.jr-hero canvas,.jr-hero::after{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+.jr-hero::after{content:"";background:linear-gradient(90deg,#09151df7,#09151dbe 35%,#09151d30 67%,#09151d99)}
+.jr-hero>div,.jr-hero i{position:relative;z-index:1}
+.jr-hero>div{max-width:68%}
+.jr-hero b{display:block;font-size:16px;line-height:1.3;margin:5px 0 2px}
+.jr-hero strong{display:block;font-size:23px}
+.jr-hero i{min-width:84px;aspect-ratio:1;border-radius:50%;background:conic-gradient(#d3f579 var(--score),#36484d 0);font-style:normal;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.jr-hero i::before{content:"";border-radius:50%;position:absolute;inset:5px;background:#13212c}
+.jr-hero i b,.jr-hero i small{position:relative;margin:0;line-height:1.07}
+.jr-hero i b{font-size:27px;color:#d3f579}
+.jr-hero i small{font-size:12px;color:#ccdae2}
+.jr-stats,.jr-rows>div,.jr-panel li{display:flex;align-items:center;gap:14px;justify-content:space-between;font-size:13px}
+.jr-stats{padding:13px 0 10px;color:#a7bac7;border-bottom:1px solid #ffffff1c}
+.jr-stats b{color:#fff;margin-left:6px}
+.jr-rows>div{margin:10px 0}
+.jr-rows span{width:155px}
+.jr-rows i{height:5px;background:#ffffff20;border-radius:5px;flex:1}
+.jr-rows em{display:block;border-radius:5px;background:#88d5d8;height:100%}
+.jr-rows b{width:65px;text-align:right}
+.jr-panel .jr-tip{border:1px solid #d3f57930;background:#d3f5790e;color:#d3f579;border-radius:11px;padding:10px 12px;font-size:13px;margin:12px 0}
+.jr-counts{font-size:12px;color:#b7c8d3;line-height:1.65}
+.jr-panel ol{padding:0;margin:6px 0 10px;overflow:auto;max-height:160px}
+.jr-panel li{padding:7px 0;border-top:1px solid #ffffff17}
+.jr-panel li span{flex:1}
+.jr-panel time{color:#ffc185}
+.jr-panel .good time{color:#d3f579}
+.jr-panel li small{color:#a7bdc8;max-width:37%;text-align:right;font-size:11px}
+.jr-panel .note{margin:8px 0 12px;font-weight:500}
+.lv-latest{display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%;font-size:13px;border-top:1px solid #ffffff20;margin-top:8px;padding:12px 0 0;color:#d3f579}
+.jr-panel .jr-credit{position:absolute;bottom:2px;right:9px;color:#ccd8df;font-size:9px;z-index:2;text-decoration:none}
+@media(max-width:980px){
+ .living .bf-keys{font-size:11px}.living .bf-odo button{font-size:0;gap:0;min-width:30px}
+ .living .bf-tool strong{max-width:14vw}
+ .living .bf-tool small{font-size:8px;letter-spacing:.07em}
+}
+@media(max-width:760px),(pointer:coarse){
+ .living .bf-top{gap:4px}.living .bf-tool{min-width:0}.living .bf-actions{flex:none}
+ .living .drv-panel [data-look],.living .drv-panel button{min-width:33px;min-height:35px;padding:5px}
+ .living .bf-tool:first-child{padding-right:3px}
+ .living .bf-tool:first-child>div{max-width:21vw}
+ .living .bf-tool strong{max-width:100%;overflow:hidden}
+ .living .bf-tool small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .living .bf-tool [data-fb=conditions]{margin-left:2px;min-width:36px;font-size:10px;gap:3px}
+ .living .bf-tool [data-fb=conditions] svg{height:16px}
+ .living .lv-check{top:23%;font-size:12px}
+}
+@media(max-width:620px){
+ .living .bf-popup{padding:9px}
+ .living .bf-dialog{padding:12px}
+ .living .bf-tool button{padding:3px;min-width:31px}
+ .living .bf-tool:first-child{flex:1;justify-content:space-between}
+ .living .bf-tool:first-child>div{flex:1;max-width:none}
+ .living .bf-tool small{font-size:7px}
+ .living .lv-tabs button{font-size:11px}
+ .living .lv-weather button{padding:4px;min-height:65px;font-size:10px}
+ .living .lv-weather{gap:4px}
+ .living .bf-buttons button{font-size:11px}
+ .living .bf-actions button span{font-size:8px}
+ .living .drv-panel{bottom:calc(169px + env(safe-area-inset-bottom))}
+ .living.in-seat .drv-panel{bottom:calc(88px + env(safe-area-inset-bottom))}
+ .living .drv-panel button{min-width:29px;padding:3px}
+ .living .drv-panel{gap:0}
+ .jr-hero{padding:10px;gap:4px}.jr-hero b{font-size:14px}.jr-hero i{min-width:70px}.jr-hero span{font-size:9px}
+ .jr-stats,.jr-rows>div,.jr-panel li{font-size:11px;gap:7px}
+ .jr-stats b{display:block;margin-left:0}.jr-stats{padding:8px 0}
+ .jr-rows span{width:120px}.jr-rows b{width:48px}
+}
+@media(max-width:369px){
+ .living .bf-actions button{min-width:27px}.living .bf-tool small{display:none}
+ .living .drv-panel [data-look],.living .drv-panel button{min-width:25px;padding:2px}
+ .living .bf-tool strong{white-space:nowrap}
+}
+@media(max-height:500px){
+ .living .bf-popup{padding:5px}
+ .living .bf-dialog{padding:12px}
+ .living .lv-check{top:30%}
+ .living .drv-panel,.living.in-seat .drv-panel{bottom:calc(72px + env(safe-area-inset-bottom))}
+ .living .drv-panel [data-look],.living .drv-panel button{min-width:28px;min-height:27px;padding:3px}
+ .living .lv-tabs{margin:8px 0}
+}

@@ -1,0 +1,72 @@
+#views .inside{width:auto;padding:0 12px;color:#fff;background:#182b36;border-color:#263944;gap:6px;font-size:13px;font-weight:750}
+#views .inside svg{color:#d3f579}#views .inside:hover{background:#304657}
+@media(max-width:1150px){#views .inside{padding:0 8px}#views button[data-go=minus],#views button[data-go=plus]{display:none}}
+@media(max-width:700px){#views .inside{padding:0 7px;font-size:11px}}
+@media(max-width:540px){#views .inside{position:absolute;bottom:36px;right:0;gap:4px;padding:0 7px;white-space:nowrap}}
+@media(max-width:350px){#views .inside svg{display:none}}
+.cab-dock,.cab-seat{position:absolute;background:#0b1c25f2;border:1px solid #dfeefa35;box-shadow:0 6px 22px #0919222b;border-radius:16px;z-index:2;display:flex;align-items:center;color:#eef6fa}
+.cab-dock{right:var(--p,var(--dd-pad));bottom:max(15px,env(safe-area-inset-bottom));padding:4px;gap:1px}
+:is(.bf,.dd-mode):not(.in-seat) :is(.cab-dock,.cab-seat){display:none}
+:is(.bf,.dd-mode) :is(.cab-dock,.cab-seat) button{font:700 12px/1.3 var(--font,Arial);border-radius:11px;min-width:37px;min-height:37px;padding:6px 9px;gap:6px}
+.cab-dock button[aria-expanded=true],.cab-dock button[aria-pressed=true]{color:#d3f579;background:#d3f57921}
+.cab-seat{padding:14px 18px 17px;flex-direction:column;align-items:stretch;width:min(298px,calc(100% - 24px));right:var(--p,var(--dd-pad));bottom:calc(71px + env(safe-area-inset-bottom));max-height:calc(100% - 97px);overflow-y:auto;touch-action:pan-y;display:block}
+.cab-note{background:#222f3b;border:1px solid #394957;padding:10px 15px 14px;border-radius:14px;margin:17px 0}
+.cab-note p{font-size:14px;line-height:1.55;margin:5px 0;color:#d4dfe8}
+.cab-note small{font-size:12px;line-height:1.5;color:#adbfcb}
+.cab-seat footer{margin:0;padding:0;gap:8px;flex-direction:row;border:0}
+.cab-seat header,.cab-seat footer{display:flex;align-items:center;justify-content:space-between}
+.cab-seat b{font-size:17px}
+.cab-seat label{display:block;color:#cad5da;font-size:12px;margin:9px 0}
+.cab-seat output{float:right;color:#d3f579}
+.cab-seat input{display:block;margin:4px 0 0;padding:0;width:100%;height:22px;accent-color:#d3f579;touch-action:none;cursor:pointer}
+.cab-seat p{font-size:12px;line-height:1.55;margin:9px 0 13px;color:#c0d0d6}
+:is(.bf,.dd-mode) .cab-seat footer button{padding:7px 14px;background:#ffffff20}
+:is(.bf,.dd-mode) .cab-seat button[data-seat=done]{background:#d3f579;color:#182b36}
+.in-seat :is(.bf-keys,.dd-controls,.dd-status){display:none}
+.in-seat .bf-odo{display:none}
+.in-seat .bf-hud,.in-seat .dd-bottom{position:static}
+.in-seat .bf-speed,.in-seat .dd-gauge{position:absolute;bottom:max(15px,env(safe-area-inset-bottom));left:var(--p,var(--dd-pad));right:auto;top:auto;min-width:0;min-height:0;padding:6px 9px;gap:8px;align-items:center}
+.in-seat .drv-panel{bottom:calc(86px + env(safe-area-inset-bottom))}
+.in-seat .bf-speed strong,.in-seat .dd-velocity>b{font-size:28px}
+.in-seat #bf-limit,.in-seat .dd-limit{height:36px;width:36px;font-size:15px;border-width:4px}
+.in-seat .dd-tach{display:none}
+.in-seat:not(.pk-run) .bf-map{width:187px}
+.in-seat :is(.bf-navigate,.dd-tip),.dd-mode.in-seat.dd-interior .dd-tip{position:absolute;right:var(--p,var(--dd-pad));left:auto;top:calc(var(--p,var(--dd-pad)) + 70px);bottom:auto;transform:none;width:max-content;max-width:min(360px,35vw);padding:10px 12px;gap:10px;min-height:0}
+.in-seat #bf-arrow{width:35px;height:35px;font-size:23px}
+.in-seat .bf-navigate strong{font-size:14px}
+.in-seat.cab-focus :is(.bf-top,.dd-top,.bf-map,.dd-route,.bf-navigate,.drv-panel,.dd-gauge,.bf-speed,.cab-dock [data-seat=seat],.cab-dock [data-seat=screen]){display:none}
+.in-seat.cab-focus:not(.cab-alert) .dd-tip{display:none}
+.cab-focus .cab-dock{opacity:.55}.cab-focus .cab-dock:hover{opacity:1}
+@media(max-width:960px){.in-seat .bf-map{max-width:169px}.in-seat .cab-dock span{display:none}}
+@media(max-width:760px),(pointer:coarse){
+ .in-seat .bf-speed,.in-seat .dd-gauge{right:10px;left:auto;bottom:auto;top:69px;min-height:44px;padding:4px 6px}
+ .in-seat .drv-panel{bottom:calc(88px + env(safe-area-inset-bottom))}
+ .in-seat .cab-dock{bottom:calc(88px + env(safe-area-inset-bottom));right:10px}
+ .in-seat .cab-seat{bottom:calc(142px + env(safe-area-inset-bottom));max-height:calc(100% - 162px)}
+ .in-seat .cab-dock span{display:none}
+ .in-seat .bf-map{max-width:142px}
+ .in-seat :is(.bf-navigate,.dd-tip),.dd-mode.in-seat.dd-interior .dd-tip{top:128px;width:176px;max-width:45%;gap:5px;padding:7px}
+ .in-seat :is(.bf-navigate strong,.dd-tip b){font-size:11px}
+ .in-seat :is(.bf-navigate small,.dd-tip span){font-size:10px;line-height:1.27}
+ .in-seat :is(#bf-arrow,.dd-tip i){display:none}
+ .in-seat .dd-route{display:none}
+ .in-seat .bf-speed button{min-height:37px}
+}
+@media(max-width:600px){
+ .in-seat :is(.bf-navigate,.dd-tip),.dd-mode.in-seat.dd-interior .dd-tip{top:202px;max-width:60%;left:10px;right:auto;width:max-content}
+ .in-seat .bf-map{max-width:141px}
+ .in-seat .cab-dock button{padding:4px;min-width:34px}
+}
+@media(max-height:500px){
+ .in-seat .bf-speed,.in-seat .dd-gauge{left:auto;right:7px;top:61px}
+ .in-seat .drv-panel,.in-seat .cab-dock{bottom:calc(72px + env(safe-area-inset-bottom))}
+ .in-seat .cab-dock button{min-height:29px;min-width:29px;padding:4px}
+ .in-seat .bf-map{max-width:120px}
+ .in-seat :is(.bf-navigate,.dd-tip),.dd-mode.in-seat.dd-interior .dd-tip{left:50%;right:auto;bottom:6px;top:auto;max-width:calc(100% - 265px);width:max-content;min-width:0;transform:translateX(-50%);padding:5px 8px}
+ .in-seat .cab-seat{bottom:6px;max-height:calc(100% - 12px);padding:7px 12px}
+ .cab-seat label{margin:4px 0}.cab-seat p{display:none}
+}
+
+/* The fixed mirror feeds would cover the side windows during a head turn. */
+.in-seat.drv-looking :is(.sd-mirrors,.bf-map,.bf-navigate,.dd-route){visibility:hidden}
+.in-seat.drv-looking:not(.cab-alert) .dd-tip{visibility:hidden}

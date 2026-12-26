@@ -1,0 +1,100 @@
+/* Life in Berlin */
+#nav{gap:clamp(13px,1.9vw,31px)}
+.life-banner,.life-hero{position:relative;isolation:isolate;width:100%;overflow:hidden;background:#192a42;border:1px solid #53607b;border-radius:20px;box-shadow:0 10px 24px #080f1c33}
+.life-scene{position:absolute;height:100%;right:0;top:0;width:100%;z-index:-1;pointer-events:none}
+.life-banner{display:flex;justify-content:space-between;text-align:left;padding:14px 24px;min-height:84px;margin:0 0 17px}
+.life-banner .life-scene{width:85%;height:181%;top:-52%}
+.life-banner:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#142339,#182b45 50%,transparent 73%)}
+.life-banner:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#192b46 37%,transparent 64%);z-index:-1}
+.life-banner:hover,.life-card:not(:disabled):hover{border-color:var(--hl)}
+.life-banner strong{display:block;font-size:clamp(21px,2vw,30px);letter-spacing:-.04em;line-height:1.16}
+.life-banner small,.life-kicker,.life-card-head{font-size:11px;font-weight:800;letter-spacing:.13em;color:var(--hl);text-transform:uppercase}
+.life-fast{background:var(--hl);color:#142118;border-radius:99px;display:flex;align-items:center;gap:14px;padding:10px 17px;font-size:14px;box-shadow:0 2px 6px #0001}
+.life-fast b{font-size:18px}
+.life-hero{padding:clamp(23px,3vw,44px);margin-bottom:26px}
+.life-hero h1,.life-detail h1{font-size:clamp(34px,4vw,55px);line-height:1.09;letter-spacing:-.06em;margin:8px 0 12px}
+.life-hero>div{max-width:max(360px,44%)}
+.life-hero p{font-size:16px;font-weight:750}
+.life-meter{margin:14px 0 6px;background:#ffffff2e;height:7px;max-width:320px;border-radius:10px;overflow:hidden}
+.life-meter i{display:block;height:100%;background:var(--hl);border-radius:8px}
+.life-hero small{color:#d5e0ed}
+.life-line,.life-card-head,.life-card-sub,.life-history>div,.life-kicker,.life-car,.life-step,.life-assist,.life-school,.life-modes,.life-rematch{display:flex;align-items:center;gap:12px}
+.life-line{margin:25px 0 15px;flex-wrap:wrap}
+.life-line h2,.life-card-head>span:first-of-type{margin-right:auto}
+.life-balance{color:var(--hl);font-size:14px;font-weight:750}
+.life-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:19px 0}
+.life-card{background:linear-gradient(113deg,color-mix(in srgb,var(--tone) 7%,#19222e),#18202a);border:1px solid #3c4855;border-radius:18px;text-align:left;display:flex;flex-direction:column;justify-content:start;align-items:stretch;gap:0;min-height:174px;padding:21px;transition:background .15s,transform .15s,border-color .15s}
+.life-card.hi{grid-column:span 2;background:radial-gradient(ellipse at 86% 130%,#9b5151,transparent 58%),linear-gradient(122deg,#33283a,#784457);border-color:#b58178}
+.life-card-head{color:var(--tone);gap:10px;font-size:10px}
+.life-card-head>i,.life-kicker svg{display:grid;place-items:center;width:39px;height:39px;border-radius:12px;background:color-mix(in srgb,var(--tone) 13%,#142030)}
+.life-kicker svg{padding:7px}
+.life-card svg{width:24px;height:24px}
+.life-stars{letter-spacing:2px;white-space:nowrap;font-size:18px;color:#75808a}
+.life-stars i{display:inline;font-style:normal}.life-stars .earned{color:#ffdc80}
+.life-card strong{font-size:clamp(19px,1.8vw,25px);letter-spacing:-.04em;margin:22px 0 6px;font-weight:800}
+.life-card-sub{justify-content:space-between;color:#c5cfdd;font-size:13px;font-weight:550;margin-top:auto}
+.life-card-sub b{font-size:20px;line-height:1;color:var(--tone)}
+.life-card.hi .life-card-sub{color:#ffeeea}
+.life-lacquer{height:45px;border-radius:10px;background:linear-gradient(165deg,#fff1 10%,#ffffff72 37%,transparent 45%,#0004),var(--tone)}
+.life-columns{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;margin-top:18px;align-items:start}
+.life-brief,.life-setup,.life-history,.life-win{border:1px solid var(--line);border-radius:19px;background:var(--panel);padding:clamp(19px,2.1vw,30px);min-width:0}
+.life-brief{background:linear-gradient(154deg,color-mix(in srgb,var(--tone) 9%,#172330),#17202a 70%)}
+.life-kicker{color:var(--tone)}.life-brief h1{font-size:clamp(29px,3.2vw,44px);margin:18px 0 12px}
+.life-brief>p{margin-bottom:20px;color:#d9e2f1;line-height:1.6}
+.life-brief .trip-map{margin:15px 0}
+.life-step{align-items:flex-start;padding:15px 0;border-top:1px solid #ffffff1f;color:#cdd5de}
+.life-step:last-child{padding-bottom:0}
+.life-step p,.life-car p,.life-history small{display:block;font-size:13px;color:#b8c5d1;line-height:1.6;margin-top:3px}
+.life-step i{flex:none;width:29px;height:29px;display:grid;place-items:center;border-radius:50%;font-size:14px;font-style:normal;font-weight:800;background:#354354}
+.life-step.now{color:var(--hl)}.life-step.now i,.life-step.done i{color:#19291c;background:var(--hl)}
+.life-setup{display:flex;flex-direction:column;gap:18px}
+.life-assist{font-size:14px;cursor:pointer}
+.life-assist input{accent-color:var(--hl);width:18px;height:18px;margin:0}
+.life-car img{width:42%;min-width:0;border-radius:13px;background:linear-gradient(#eef3f6,#cad5dc)}
+.life-setup .cta{min-height:49px}.life-setup select{max-width:100%}
+.life-feedback,.life-caution,.life-manifest{background:#203542;color:#d4edf8;padding:15px;border-radius:12px;font-size:14px;line-height:1.6}
+.life-caution{color:#ffd398}
+.life-history,.life-win{margin-top:22px}
+.life-history>div{justify-content:space-between;padding-top:14px;margin-top:13px;border-top:1px solid #ffffff20}
+.life-history b{color:var(--hl);white-space:nowrap}
+.life-win{background:linear-gradient(120deg,#2c493a,#172731);text-align:center}.life-win h2{margin-bottom:8px}.life-win small{color:var(--hl)}.life-win .life-stars{font-size:30px}
+.life-manifest{background:#263b42;padding:14px;display:grid;gap:5px;margin:0 0 14px}
+.life-manifest .load-progress{font-size:13px;color:var(--hl)}
+.life-manifest button{min-height:40px;margin-top:6px}
+.life-modes{background:#0d171f;padding:5px;border-radius:12px;margin:15px 0 5px}
+.life-modes button{flex:1;padding:9px 5px;border-radius:9px;font-size:14px}
+.life-modes .on{background:#30434a;color:var(--hl)}
+.life-school{margin:14px 0;gap:8px}
+.life-school button{flex:1;font-size:14px;min-height:43px;padding:8px;line-height:1.2}
+.life-rematch{margin-top:20px;align-items:flex-end}
+.life-rematch label{min-width:0;flex:1}.life-rematch select{max-width:100%}
+.life .note{font-size:13px;line-height:1.6}
+@media(min-width:1050px){.life-banner{justify-content:flex-start;gap:44px}.life-banner .life-scene{height:190%;top:-54%;width:80%}}
+@media(max-width:1130px){#nav svg{display:none}#nav{gap:15px}}
+@media(max-width:950px){.life-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.life-card.hi{grid-column:auto}.life-columns{gap:16px;grid-template-columns:1fr 1fr}.life-car{flex-direction:column;align-items:flex-start}.life-car img{width:65%}.life-hero .life-scene{right:-10%}.life-hero{background:#132237}}
+@media(min-width:736px) and (max-width:900px){#nav{gap:11px}#nav button{font-size:12px}.bar{gap:7px}.logo{font-size:19px}.logo svg{width:24px}#actions{gap:3px}}
+@media(max-width:735px){#nav{gap:3px}#nav button{font-size:clamp(10px,2.94vw,13px);gap:3px}#nav b{font-size:10px;padding:3px 4px}
+.life-banner{padding:12px 14px;min-height:74px;border-radius:15px;margin-bottom:12px}
+.life-banner .life-scene{width:100%;height:165%;top:-23%}.life-banner small{font-size:9px;letter-spacing:.08em}.life-fast{font-size:11px;padding:8px 12px;gap:5px}.life-fast b{font-size:14px}
+.life-hero .life-scene{height:85%;top:18%;right:-6%;width:115%}.life-hero{padding:23px 17px 80px;background:linear-gradient(134deg,#112439,#433e69)}
+.life-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#122238f5,transparent 86%),linear-gradient(#172942 16%,transparent 54%)}
+.life-hero h1{font-size:35px}.life-meter{max-width:51%}.life-hero p{font-size:13px}.life-hero small{font-size:11px}
+.life-columns{grid-template-columns:1fr;gap:13px}.life-car{flex-direction:row;align-items:center}.life-car img{width:40%}.life-setup{gap:12px}
+.life-grid{gap:10px}.life-card{padding:15px;min-height:135px}.life-card-head{font-size:9px}.life-card strong{margin:13px 0 6px}.life-line{gap:8px}
+.life-school button{font-size:12px;padding:6px}.life-line h2{font-size:22px}.life-line button{font-size:12px;padding:7px 10px}.life-balance{font-size:12px}
+.life-detail h1{font-size:28px}.life-brief p{font-size:13px;margin-bottom:9px}.life-step{padding:9px 0}.life-step p{font-size:12px;margin:2px 0}
+.life-rematch{flex-direction:column;align-items:stretch}
+}
+@media(max-width:590px){.life-grid{grid-template-columns:1fr}.life-card{min-height:122px}.life-hero{margin-bottom:15px}.life-hero .life-scene{right:-9%}.life-card-head>i{width:33px;height:33px}.life-line{margin:16px 0}.life-grid{margin:11px 0}.life-setup,.life-brief{padding:16px}}
+@media(max-width:373px){.life-fast{font-size:10px;padding:8px}.life-line h2{font-size:18px}.life-line button{font-size:11px;padding:6px}.life-balance{font-size:11px}.life-banner small{font-size:8px}.life-banner strong{font-size:19px}}
+
+
+.life-card .life-luggage{display:none}
+@media(min-width:951px){
+ .life-card.hi{position:relative;overflow:hidden}
+ .life-card .life-luggage{display:block;width:28%;height:86%;position:absolute;bottom:1%;right:10%;pointer-events:none}
+}
+@media(max-width:680px){
+ .life-banner .life-scene{top:-36%;height:164%;width:95%}
+ .life-banner .life-fast{font-size:0;gap:0;padding:0;width:33px;height:33px;justify-content:center;align-self:center}
+}

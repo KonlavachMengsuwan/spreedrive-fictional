@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+tmp/
+qa-env
+qa/*.png
+qa/*.webp
+qa/*.jpg
+qa/*.webm
+qa/*.html
+__pycache__/
+*.pyc
+qa/*.pcm

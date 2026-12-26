@@ -1,0 +1,64 @@
+#city-board,#city-modes,.ds-trio,.ds-board{display:grid;gap:12px;min-width:0}
+#city-board{grid-template-columns:1.55fr 1fr;margin-bottom:16px}
+#city-modes,.ds-board{grid-template-columns:1fr 1fr}
+#city-board .life-banner{margin:0;height:100%}
+#city-board .life-scene{width:80%;height:171%;top:-44%}
+#city-board .life-fast{font-size:0;gap:0;align-self:center;justify-content:center;padding:0;width:34px;height:34px}
+#city-board .life-banner{justify-content:start;gap:28px}
+.ds-card,.ds-hero,.ds-tile,.ds-request,.ds-step,.ds-check,.ds-current,.ds-row,.ds-rider,.ds-demo>div{display:flex;align-items:center;gap:12px}
+.ds-hero,.ds-card{position:relative;isolation:isolate;border:1px solid var(--stroke);border-radius:19px;padding:14px 18px;overflow:hidden;text-align:left;justify-content:start;background:linear-gradient(115deg,var(--wash),var(--wash2))}
+.ds-hero:before,.ds-card:before{content:'';position:absolute;inset:0;z-index:-1;opacity:.13;background:repeating-linear-gradient(130deg,transparent 0 7px,var(--bright) 8px 9px);mask-image:linear-gradient(90deg,transparent 66%,black)}
+.ds-card svg,.ds-hero svg{flex-shrink:0;width:clamp(34px,4vw,62px)}
+.cab{--wash:#45332a;--wash2:#6b4828;--bright:#ffcf77;--stroke:#936e47}
+.lessons{--wash:#1a3b47;--wash2:#265253;--bright:#88eee1;--stroke:#417475}
+.ds-card span,.ds-hero h3{display:block;font-size:clamp(17px,1.35vw,22px);font-weight:800;letter-spacing:-.03em;line-height:1.25}
+.ds-hero h3{font-size:24px;margin:6px 0}
+.ds-hero small,.ds-card small,.ds-tag,.fare-ticket small{display:flex;color:var(--bright);font-size:10px;font-weight:800;letter-spacing:.11em;margin-bottom:4px;text-transform:uppercase}
+.ds-hero span{font-size:13px;color:#e3dddc}
+.ds-current,.ds-row,.ds-tag{justify-content:space-between}
+.ds-current{font-size:15px;letter-spacing:-.02em;font-weight:750;margin:16px 0}
+.ds-current span,.ds-request span:not(.ds-tag),.ds-rider p,.ds-check,.ds-tile{color:#c3d1db;font-size:14px;letter-spacing:0;font-weight:520}
+.ds-board{gap:10px}
+.ds-request,.ds-tile,.ds-step{background:#202e3d;border:1px solid #465260;border-radius:15px;padding:16px;text-align:left}
+.ds-request{align-items:flex-start;flex-direction:column;gap:6px}
+.ds-request strong{font-size:18px;letter-spacing:-.03em}
+.ds-request small{font-size:12px;color:#ffcf77}
+.ds-tag{color:#abbfce;width:100%;align-items:center}.ds-tag b{font-size:16px;letter-spacing:-.02em;color:#ffcf77}
+.ds-request:hover,.ds-card:hover,.ds-tile:hover,.ds-step:hover,.ds-step[aria-pressed=true]{border-color:var(--hl);color:var(--hl)}
+.ds-rider{background:#202e3d;padding:15px;border-radius:18px}
+.ds-rider b{border-radius:50%;width:44px;height:44px;display:grid;place-items:center;flex-shrink:0;font-size:20px;background:#ffcf77;color:#273443}
+.ds-rider p{line-height:1.45;margin:4px 0 0}
+.ds-row{margin-top:16px}.ds-check{cursor:pointer;min-height:34px}
+.ds-check input{width:19px;height:19px;accent-color:var(--hl);margin:0}
+.ds-trio{grid-template-columns:repeat(3,1fr)}
+.ds-tile{gap:8px;font-weight:760;justify-content:start}.ds-tile b{color:#7fe9d7;font-size:11px}
+.sheet .ds-desc{margin:15px 0;color:#d9e7f2}
+.ds-demo{border:1px solid #465969;background:#111b24;overflow:hidden;border-radius:15px}
+.ds-demo canvas{display:block;width:100%;height:auto}
+.ds-demo>div{padding:9px 14px}
+.ds-demo button{min-width:72px;font-size:13px;font-weight:800;border-radius:8px;background:#8fe8dc;color:#0f232a;padding:9px}
+.ds-demo input{min-width:0;width:100%;accent-color:#8fe8dc}
+.ds-steps{display:flex;gap:6px;margin:15px 0 10px}.ds-step{flex:1;padding:10px 6px;min-height:45px;text-align:center;border-radius:11px;font-size:13px}
+.ds-step[aria-pressed=true]{background:#263c35}
+#ds-tip{font-size:15px;color:#eff4fa;line-height:1.44;min-height:3em}
+.fare-wrap{position:absolute;z-index:5;inset:0;display:grid;place-items:center;background:linear-gradient(0deg,#10192040,transparent 70%);pointer-events:none}
+.ride-paused .fare-wrap,.fare-wrap[hidden]{display:none}
+.fare-ticket{max-width:min(310px,92vw);text-align:left;background:#101b27f5;border:1px solid #ab8655;border-radius:18px;box-shadow:0 12px 25px #0e162a47;padding:18px 22px;pointer-events:auto}
+.fare-ticket small{color:#ffcb60}.fare-ticket strong{font-size:19px;letter-spacing:-.04em}
+.fare-ticket p{font-size:14px;margin:9px 0 14px;color:#dddfeb;line-height:1.5}
+.fare-ticket button,.fare-ticket button:hover{background:#ffcb60;color:#131c29;font-weight:850;width:100%}
+@media(min-width:1250px){#city-board .life-fast{width:auto;font-size:13px;gap:12px;height:40px;padding:10px 16px}}
+@media(max-width:1110px){#city-board{grid-template-columns:1.18fr 1fr}.ds-card{padding:10px 11px;gap:8px}}
+@media(max-width:900px){#city-board{grid-template-columns:1fr 1fr}.ds-card span{font-size:15px}.ds-card svg{width:30px}#city-board .life-banner{gap:10px;padding:12px}}
+@media(max-width:735px){
+ #city-board{grid-template-columns:1fr;gap:8px;margin-bottom:12px}#city-modes{gap:8px}
+ #city-board .life-scene{width:92%}#city-board .life-banner{min-height:65px;justify-content:space-between}
+ .ds-card{border-radius:14px;padding:10px;justify-content:center;min-height:53px;gap:7px}.ds-card small{display:none}.ds-card svg{width:30px}.ds-card span{font-size:clamp(13px,3.8vw,16px)}
+ .ds-trio,.ds-board{grid-template-columns:1fr;gap:8px}.ds-tile{min-height:46px;padding:12px 15px}
+ .ds-current{flex-wrap:wrap;gap:5px}.ds-current span{font-size:12px}.ds-request{padding:12px 15px;gap:2px}.ds-tag{font-size:10px}.ds-request strong{font-size:17px}
+ .ds-hero h3{font-size:19px}.ds-step{font-size:12px;padding:8px 3px}.ds-steps{gap:4px}.ds-row .cta{font-size:13px;padding:9px 12px}
+ #ds-tip{font-size:14px;min-height:5.2em}.ds-card:before{display:none}
+}
+@media(max-height:500px){.fare-ticket{padding:12px 16px;max-width:250px}.fare-ticket p{font-size:12px;margin:5px 0 7px}.fare-ticket strong{font-size:16px}.fare-ticket button{min-height:38px}}
+
+@media(pointer:coarse){.fare-ticket button{font-size:0}.fare-ticket button:after{content:"Pick up";font-size:14px}}

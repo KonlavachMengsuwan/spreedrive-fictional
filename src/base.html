@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#11181f"><meta name="referrer" content="no-referrer">
+<meta name="author" content="Konlavach Mengsuwan">
+<meta name="description" content="Take the Berlin Weekend Challenge, share streets with buses and cyclists, and drive cars with fictional stats. A free, non-commercial game by Konlavach Mengsuwan.">
+<title>SpreeDrive 4.1 · Berlin Stories</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='10' fill='%23111921'/%3E%3Cpath d='M38 9H14L3 24H23L13 34H23L37 18H16L19 15H33Z' fill='%23d2f771'/%3E%3C/svg%3E">
+<style>/*CSS*/</style></head>
+<body>
+<header class="mast"><div class="wrap bar">
+ <div class="game-brand">
+  <button class="logo" data-go="home" aria-label="SpreeDrive home"><svg width="40" height="32" viewBox="0 0 40 32" fill="currentColor"><path d="M40 2H13L1 19H22L18 24H4L0 30H22L35 13H14L18 8H36Z"/></svg>Spree<span>Drive</span><em>4.1</em></button>
+  <small>Game by <strong id="game-maker">Konlavach Mengsuwan</strong></small>
+ </div>
+ <nav id="nav"></nav>
+ <div id="actions"></div>
+</div></header>
+<main class="wrap main">
+ <button class="game-notice" type="button" data-go="about" aria-haspopup="dialog">
+  <span>Fictional prices and specs<span class="notice-wide"> · Original vehicles · Offline edition</span></span>
+  <strong>Disclaimer</strong>
+ </button>
+ <section id="home"><div id="city-board"><div id="life-promo"></div><div id="city-modes"></div></div>
+  <div class="hero">
+   <div id="stage">
+    <div class="backwall"></div><div class="rim"></div>
+    <canvas id="showcar" tabindex="0" aria-label="3D preview. Drag or use arrow keys to rotate. Pinch or scroll to zoom."></canvas>
+    <div id="title"></div><div id="stagebuttons"></div><div id="finish"></div><div id="views"></div>
+   </div>
+   <div class="config" id="config"></div>
+  </div>
+  <section id="catalogue">
+   <div class="browse"><h2>Explore cars <span id="results"></span></h2>
+    <div class="find"><label class="search"><i id="lens"></i><input id="query" type="search" aria-label="Search make, model or trim" placeholder="Search make, model or trim"></label>
+    <button class="btn" id="filters" data-go="filters"></button></div>
+   </div>
+   <div class="filterrow"><div id="chips"></div><div class="sorting"><div id="viewOptions"></div><label class="sort"><span>Sort by</span><select id="sort" aria-label="Sort results"><option value="order">Featured</option><option value="price">Lowest price</option><option value="high">Highest price</option><option value="range">EV range</option><option value="monthly">Energy cost</option><option value="five">Price + energy</option><option value="power">Most power</option><option value="boot">Boot space</option><option value="length">Shortest</option><option value="alpha">Make A–Z</option></select></label></div></div>
+   <div id="filterstate"></div>
+   <div id="cards"></div><div id="more"></div>
+  </section>
+ </section>
+ <section id="page" hidden></section>
+ <footer id="footer"></footer>
+</main>
+<template id="disclaimer">
+ <section class="disclaimer" aria-labelledby="notice-heading">
+  <h3 id="notice-heading">Disclaimer</h3>
+  <p>SpreeDrive 4.1 is a free, non-commercial game made for fun. Its creator earns no money from it. The game is independent of car makers and dealers. They do not sponsor or endorse it.</p>
+  <p>All car makers, model names and vehicle emblems in this edition are fictional. Any resemblance to real vehicles is coincidental.</p>
+  <p>The 3D cars and interiors are simplified illustrations. The actual design, equipment, luggage capacity and driving feel may differ.</p>
+  <p><strong>All prices, trims, specifications and equipment are fictional.</strong> The budget and energy calculations use these game values. The game makes no sales offers or purchase recommendations. Check real vehicles and prices with a dealer. The exercises cannot replace professional driving instruction.</p>
+  <details lang="de">
+   <summary>Deutsch · Hinweise zum Spiel</summary>
+   <p>SpreeDrive 4.1 ist ein kostenloses, unabhängiges und nicht kommerzielles Spiel zur Unterhaltung. Der Entwickler verdient damit kein Geld. Es besteht keine Verbindung zu Fahrzeugherstellern oder Händlern. Sie sponsern oder empfehlen das Spiel nicht.</p>
+   <p>Alle Fahrzeugmarken, Modellnamen und Embleme dieser Ausgabe sind frei erfunden.</p>
+   <p>Die 3D-Modelle, Innenräume, Laderäume und das Fahrverhalten sind vereinfacht dargestellt. Reale Fahrzeuge können davon abweichen.</p>
+   <p><strong>Alle Preise, Varianten, technischen Daten und Ausstattungen sind frei erfunden.</strong> Auch die Kostenberechnungen basieren auf diesen Spielwerten. Das Spiel enthält weder Verkaufsangebote noch Kaufempfehlungen. Prüfe das konkrete Fahrzeug und den aktuellen Preis beim Händler. Die Fahrübungen ersetzen keinen Fahrunterricht.</p>
+  </details>
+ </section>
+</template>
+<dialog id="modal"></dialog>
+<div id="toast" role="status" hidden></div>
+<div id="drive" hidden></div>
+<noscript>Open this HTML in a browser with JavaScript and WebGL enabled.</noscript>
+<script>/*THREE*/</script>
+<script>/*VENDOR*/</script>
+<script>/*DATA*/</script>
+<script>/*CODE*/</script>
+</body></html>
